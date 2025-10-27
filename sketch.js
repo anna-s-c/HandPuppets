@@ -3,6 +3,11 @@ function setup() {
 }
 
 function draw() {
-  background(200);
+  background(500);
   circle(mouseX, mouseY, 20);
 }
+
+
+function windowResized() {
+  resizeCanvas(windowWidth, windowHeight);
+} 
